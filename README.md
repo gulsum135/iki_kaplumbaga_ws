@@ -1,6 +1,7 @@
 # İki Kaplumbağa - ROS 2 Launch Ödevi
 
-![Uploading Ekran Görüntüsü - 2026-12-18 14-07-06.png…]()
+<img width="1063" height="537" alt="Ekran Görüntüsü - 2026-12-18 14-07-06" src="https://github.com/user-attachments/assets/45843bcd-4b8f-47e1-a093-d209a729bf70" />
+
 
 
 Bu depo, ROS 2 Humble ve turtlesim kullanılarak iki kaplumbağanın ayrı namespace'lerde çalıştırılmasını gösterir.
